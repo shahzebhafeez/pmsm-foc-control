@@ -1,0 +1,15 @@
+# Next.js website (keep in a separate repository or exclude from FOC code)
+portfolio/
+
+# MATLAB & Simulink
+*.asv
+*.slxc
+slprj/
+*.log
+*.meta
+*.cache
+intro.mp4
+code.png
+foc_simulation_results.png
+pmsm_foc_diagram.png
+pmsm_foc_simulink.png
